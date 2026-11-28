@@ -26,6 +26,7 @@
       <a href="education.html">Education</a>
       <a href="experience.html">Experience</a>
       <a href="honors.html" aria-current="page">Honors</a>
+      <a href="gallery.html">Gallery</a>
       <a href="cv.pdf">CV</a>
     </nav>
   </header>
@@ -66,7 +67,7 @@
 <script>
   (function () {
     var base = "https://vaskarchakma.goatcounter.com/counter/";
-    var paths = ["/", "/index.html", "/publications.html", "/education.html", "/experience.html", "/honors.html"];
+    var paths = ["/", "/index.html", "/publications.html", "/education.html", "/experience.html", "/honors.html", "/gallery.html"];
     var num = function (d) { return d && d.count ? parseInt(String(d.count).replace(/[^0-9]/g, ""), 10) || 0 : 0; };
     var get = function (path) {
       return fetch(base + encodeURIComponent(path) + ".json")
