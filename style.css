@@ -157,10 +157,6 @@ details .dated { margin-top: 12px; grid-template-columns: 100px minmax(0, 1fr); 
 .album-count { position: absolute; right: 8px; bottom: 8px; background: rgba(17, 17, 17, 0.72); color: #fff; font-size: 12px; font-weight: 500; padding: 3px 8px; border-radius: 3px; }
 .back-link { font-size: 14px; font-weight: 500; }
 .album-caption { font-size: 15px; line-height: 1.6; color: #2a2a2a; }
-.album-grid { columns: 160px; column-gap: 14px; }
-.album-grid a { display: block; margin-bottom: 14px; break-inside: avoid; }
-.album-grid img { width: 100%; height: auto; border: 1px solid #e8e8e8; background: #f6f6f6; }
-.album-grid a:hover img { opacity: 0.88; }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--rule); padding-top: 20px; font-size: 13px; color: #777; }
