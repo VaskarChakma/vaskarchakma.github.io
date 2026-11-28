@@ -140,12 +140,16 @@ summary { cursor: pointer; font-weight: 500; color: var(--accent); padding: 4px 
 details .dated { margin-top: 12px; grid-template-columns: 100px minmax(0, 1fr); }
 
 /* ---------- Gallery ---------- */
-.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 28px 24px; }
-.photo { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.year-group { gap: 18px; }
+.year-group + .year-group { border-top: 1px solid #e6e6e6; padding-top: 32px; }
+.year-heading { font-size: 20px; }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 20px 16px; }
+.photo { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .photo a { display: block; }
 .photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid #e8e8e8; background: #f6f6f6; }
-.photo figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-2); display: flex; flex-direction: column; gap: 2px; }
-.photo-meta { font-size: 13px; color: var(--muted); }
+.photo a:hover img { opacity: 0.88; }
+.photo figcaption { font-size: 13px; line-height: 1.45; color: var(--ink-2); display: flex; flex-direction: column; gap: 2px; }
+.photo-meta { font-size: 12px; color: var(--muted); }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--rule); padding-top: 20px; font-size: 13px; color: #777; }
