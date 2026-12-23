@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Page not found — Vaskar Chakma</title>
+  <link rel="icon" type="image/png" href="/assets/coding.png">
+  <link rel="stylesheet" href="/assets/style.css?v=2">
+  <script>
+    (function () {
+      var moved = {
+  "CardioForest.pdf": "papers/CardioForest.pdf",
+  "JITCF.pdf": "papers/JITCF.pdf",
+  "M2M.pdf": "papers/M2M.pdf",
+  "UHPC.pdf": "papers/UHPC.pdf",
+  "house.pdf": "papers/house.pdf",
+  "smoking.pdf": "papers/smoking.pdf",
+  "icufn1.pdf": "papers/icufn1.pdf",
+  "uav.pdf": "papers/uav.pdf",
+  "6g.pdf": "slides/6g.pdf",
+  "icaiic.pdf": "slides/icaiic.pdf",
+  "icufn.pdf": "slides/icufn.pdf",
+  "jcci.pdf": "slides/jcci.pdf",
+  "icngc_poster.pdf": "slides/icngc_poster.pdf",
+  "HSK.jpg": "certificates/HSK.jpg",
+  "SIE.jpg": "certificates/SIE.jpg",
+  "SML.pdf": "certificates/SML.pdf",
+  "SSLS.pdf": "certificates/SSLS.pdf",
+  "Blood.pdf": "rhuvaga/Blood.pdf",
+  "Constitution.pdf": "rhuvaga/Constitution.pdf",
+  "HRDW.pdf": "rhuvaga/HRDW.pdf",
+  "RhuVaGa_2022.pptx": "rhuvaga/RhuVaGa_2022.pptx",
+  "notice.pdf": "rhuvaga/notice.pdf",
+  "style.css": "assets/style.css",
+  "script.js": "assets/script.js",
+  "coding.png": "assets/coding.png",
+  "vas.jpg": "images/vas.jpg",
+  "vaskar.png": "images/vaskar.png"
+};
+      var name = decodeURIComponent(location.pathname).replace(/^\//, "");
+      var album = name.match(/^album-(.+?)(\.html)?$/);
+      var to = Object.prototype.hasOwnProperty.call(moved, name) ? moved[name] : album ? "albums/" + album[1] + ".html" : "";
+      if (to) location.replace("/" + to + location.search + location.hash);
+    })();
+  </script>
+</head>
+<body>
+<div class="page">
+  <div class="page-intro">
+    <h1>Page not found</h1>
+    <p>This page doesn't exist or has moved. <a href="/">Go to the home page</a></p>
+  </div>
+</div>
+</body>
+</html>
